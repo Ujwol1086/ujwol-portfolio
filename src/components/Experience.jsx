@@ -27,7 +27,7 @@ const Experience = ({ isDarkMode }) => {
     },
    
     {
-      title: 'Bachelor in Information Technology',
+      title: 'Bachelor of Science in Computer Science and Information Technology',
       company: 'Tribhuvan University',
       location: 'Kathmandu, Nepal',
       period: '2021 - Present',
