@@ -30,7 +30,7 @@ const Experience = ({ isDarkMode }) => {
       title: 'Bachelor of Science in Computer Science and Information Technology',
       company: 'Tribhuvan University',
       location: 'Kathmandu, Nepal',
-      period: '2021 - Present',
+      period: '2021 - 2026',
       type: 'education',
       description: 'Graduated with distinction focusing on software development, web technologies, and system design. Completed multiple projects in full-stack development.',
       technologies: ['Programming', 'Database Design', 'Software Engineering', 'Project Management', 'DSA'],
