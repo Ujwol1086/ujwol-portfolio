@@ -5,11 +5,8 @@ import {
   Database,
   Palette,
   User,
-  Award,
   Target,
-  Zap,
   Globe,
-  Heart,
   Star,
   TrendingUp,
 } from "lucide-react";
@@ -81,59 +78,35 @@ const About = ({ isDarkMode }) => {
     },
   ];
 
-  // Skills with progress percentages
+  // Stack used across professional and personal projects
   const skills = [
     {
       title: "Frontend Development",
-      desc: "React, HTML5, CSS3, JavaScript, TypeScript",
+      desc: "React, Next.js, TypeScript, Tailwind CSS",
       icon: Code,
-      progress: 95,
     },
     {
       title: "Backend Development",
-      desc: "Node.js, PHP, Express.js, REST APIs",
+      desc: "Node.js, Express, Python, FastAPI, REST APIs",
       icon: Server,
-      progress: 90,
     },
     {
       title: "Database Management",
       desc: "MongoDB, MySQL, PostgreSQL",
       icon: Database,
-      progress: 80,
     },
     {
-      title: "Design & Tools",
-      desc: "Figma, Adobe Suite, Git, Docker",
+      title: "Deployment & Tools",
+      desc: "AWS EC2 and S3, Docker, Git, GitHub Actions",
       icon: Palette,
-      progress: 75,
     },
   ];
 
   const achievements = [
-    {
-      icon: Award,
-      title: "2+ Years",
-      desc: "Professional Experience",
-      color: "text-yellow-500",
-    },
-    {
-      icon: Target,
-      title: "30+",
-      desc: "Projects Completed",
-      color: "text-blue-500",
-    },
-    {
-      icon: Zap,
-      title: "24/7",
-      desc: "Problem Solver",
-      color: "text-green-500",
-    },
-    {
-      icon: Heart,
-      title: "100%",
-      desc: "Client Satisfaction",
-      color: "text-red-500",
-    },
+    { icon: Server, title: "REST APIs", desc: "Node.js, Express, and FastAPI", color: "text-blue-500" },
+    { icon: Database, title: "Database design", desc: "MongoDB, MySQL, and PostgreSQL", color: "text-yellow-500" },
+    { icon: Globe, title: "AWS deployment", desc: "EC2 hosting and S3 storage", color: "text-green-500" },
+    { icon: Target, title: "App integration", desc: "Connecting React interfaces to backend services", color: "text-purple-500" },
   ];
 
   const slideInLeft = {
@@ -229,9 +202,8 @@ const About = ({ isDarkMode }) => {
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}
           >
-            A passionate full-stack developer with a love for creating
-            innovative solutions and turning complex problems into elegant,
-            user-friendly applications.
+            I work across the frontend, APIs, and data layers of web
+            applications, from building features to troubleshooting deployments.
           </motion.p>
         </motion.div>
 
@@ -283,7 +255,7 @@ const About = ({ isDarkMode }) => {
                       isDarkMode ? "text-gray-400" : "text-gray-500"
                     }`}
                   >
-                    Full-Stack Developer & Problem Solver
+                    Full-Stack & Backend Developer
                   </p>
                 </div>
               </div>
@@ -293,14 +265,13 @@ const About = ({ isDarkMode }) => {
                   isDarkMode ? "text-gray-300" : "text-gray-600"
                 }`}
               >
-                I'm a detail-oriented developer who thrives on creating seamless
-                user experiences and robust backend systems. With expertise in
-                modern web technologies, I bring ideas to life through clean
-                code and innovative solutions.
+                My recent work includes environmental assessment, carbon management,
+                and HR software. I build interfaces in React and Next.js, write
+                APIs with Node.js or Python, and deploy applications on AWS.
               </p>
             </motion.div>
 
-            {/* Skills Progress */}
+            {/* Core skills */}
             <motion.div
               className="space-y-6"
               variants={staggerContainer}
@@ -362,28 +333,6 @@ const About = ({ isDarkMode }) => {
                         </p>
                       </div>
                     </div>
-                    <span
-                      className={`text-sm font-bold ${
-                        isDarkMode ? "text-blue-400" : "text-blue-600"
-                      }`}
-                    >
-                      {skill.progress}%
-                    </span>
-                  </div>
-
-                  {/* Progress Bar */}
-                  <div
-                    className={`w-full h-3 rounded-full ${
-                      isDarkMode ? "bg-gray-700" : "bg-gray-200"
-                    } overflow-hidden`}
-                  >
-                    <motion.div
-                      className={`h-full rounded-full bg-linear-to-r from-blue-500 to-purple-500`}
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${skill.progress}%` }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, delay: index * 0.1 }}
-                    />
                   </div>
                 </motion.div>
               ))}
@@ -470,7 +419,7 @@ const About = ({ isDarkMode }) => {
                   isDarkMode ? "text-white" : "text-gray-900"
                 }`}
               >
-                Key Achievements
+                Engineering Focus
               </h3>
 
               <div className="grid grid-cols-2 gap-6">

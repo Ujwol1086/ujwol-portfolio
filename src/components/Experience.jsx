@@ -6,52 +6,50 @@ import SectionTitle from './SectionTitle'
 const Experience = ({ isDarkMode }) => {
   const experiences = [
     {
-      title: 'Junior Full Stack Developer',
+      title: 'Software Engineer',
+      company: 'ATA Alliance',
+      location: 'Remote',
+      period: 'Sep 2026 - Present',
+      type: 'professional',
+      description: 'Build FastAPI services and MySQL data models for an HR management system, develop Next.js interfaces, and manage deployments on AWS EC2 and S3. Also integrate Laravel APIs into a student management system.',
+      technologies: ['React', 'Next.js', 'Python', 'FastAPI', 'MySQL', 'AWS EC2', 'AWS S3'],
+      icon: Briefcase
+    },
+    {
+      title: 'Software Developer',
       company: 'Neutrotex Computer IT Solutions and Innovation Pvt. Ltd.',
-      location: 'Onsite',
-      period: '2024 - Present',
-      type: 'Full Time',
-      description: 'Built custom websites and web applications for small businesses and startups. Managed end-to-end project delivery from requirements gathering to deployment.',
-      technologies: ['ExpressJs', 'ReactJs','NextJs', 'NodeJs', 'MongoDb', 'Tailwind','React Native','TypeScript'],
+      location: 'Kathmandu, Nepal',
+      period: 'Apr 2025 - Present',
+      type: 'professional',
+      description: 'Build Node.js and Express features for an environmental impact assessment platform. Developed Node.js APIs for Nepscape’s booking workflows and Python backend features for the CarbonRP carbon management platform.',
+      technologies: ['Node.js', 'Express', 'React', 'Next.js', 'Python', 'MongoDB'],
       icon: Building2
     },
     {
       title: 'Full Stack Developer Intern',
-      company: 'Goma Engineering Consultant Pvt. Ltd.',
-      location: 'Remote',
-      period: '2024 - 2025',
+      company: 'Goma Engineering Consultation Pvt. Ltd.',
+      location: 'Kathmandu, Nepal',
+      period: 'Feb 2025 - Apr 2025',
       type: 'internship',
-      description: 'Leading development of modern web applications using React, Node.js, and cloud technologies. Collaborated with cross-functional teams to deliver scalable solutions.',
-      technologies: ['React', 'Node.js', 'MongoDB','ExpressJs','TypeScript'],
+      description: 'Built React interfaces, integrated REST APIs, and contributed to Node.js and Express features. Helped test and debug application functionality.',
+      technologies: ['React', 'JavaScript', 'Node.js', 'Express', 'REST APIs'],
       icon: Code
     },
-   
     {
-      title: 'Bachelor of Science in Computer Science and Information Technology',
-      company: 'Tribhuvan University',
+      title: 'BSc in Computer Science and Information Technology',
+      company: 'Prime College',
       location: 'Kathmandu, Nepal',
       period: '2021 - 2026',
       type: 'education',
-      description: 'Graduated with distinction focusing on software development, web technologies, and system design. Completed multiple projects in full-stack development.',
-      technologies: ['Programming', 'Database Design', 'Software Engineering', 'Project Management', 'DSA'],
+      description: 'Coursework included software development, databases, and data structures.',
+      technologies: ['Programming', 'Database Design', 'Software Engineering'],
       icon: GraduationCap
     },
-    {
-      title: 'Freelance Web Developer',
-      company: 'Self-Employed',
-      location: 'Remote',
-      period: '2022 - Present',
-      type: 'work',
-      description: 'Built custom websites and web applications for small businesses and startups. Managed end-to-end project delivery from requirements gathering to deployment.',
-      technologies: ['ExpressJs', 'ReactJs', 'NodeJs', 'MongoDb', 'TypeScript', 'NextJs'],
-      icon: Briefcase
-    },
-    
   ]
 
   const getTypeColor = (type) => {
     switch (type) {
-      case 'Full Time':
+      case 'professional':
         return 'from-blue-500 to-blue-600'
       case 'internship':
         return 'from-green-500 to-green-600'
@@ -68,8 +66,8 @@ const Experience = ({ isDarkMode }) => {
 
   const getTypeBadge = (type) => {
     const badges = {
-      'Full Time': { 
-        text: 'Full Time', 
+      professional: {
+        text: 'Professional',
         bg: isDarkMode ? 'bg-blue-900 text-blue-200' : 'bg-blue-100 text-blue-800' 
       },
       'Part Time': { 
