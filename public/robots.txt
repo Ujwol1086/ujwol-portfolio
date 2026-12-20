@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ujwolaryal.com/sitemap.xml
+Sitemap: https://www.ujwolaryal.com.np/sitemap.xml

@@ -1,29 +1,21 @@
 import { motion } from 'framer-motion'
-import { Code, Server, Database, Palette, User, Briefcase, Award } from 'lucide-react'
+import { Code, Server, Database, Cloud, GitBranch, Layers } from 'lucide-react'
 import Section from './Section'
 import SectionTitle from './SectionTitle'
 
 const Skills = ({ isDarkMode }) => {
-  // skills data and their progress level
   const skills = [
-    { name: 'Frontend Development', level: 95, icon: Code },
-    { name: 'Backend Development', level: 85, icon: Server },
-    { name: 'Database Management', level: 80, icon: Database },
-    { name: 'UI/UX Design', level: 75, icon: Palette },
-    { name: 'Problem Solving', level: 95, icon: User },
-    { name: 'Team Leadership', level: 90, icon: Briefcase }
+    { name: 'Backend', stack: 'Node.js, Express, Python, FastAPI, REST APIs', icon: Server },
+    { name: 'Frontend', stack: 'React, Next.js, JavaScript, TypeScript, Tailwind CSS', icon: Code },
+    { name: 'Databases', stack: 'MongoDB, MySQL, PostgreSQL', icon: Database },
+    { name: 'Cloud and delivery', stack: 'AWS EC2 and S3, Docker, GitHub Actions', icon: Cloud }
   ]
 
-  // Certifications
-
-  const certifications = [
-    'MERN Stack Development',
-    'Python Intermediate',
-    'PHP Beginner',
-    // 'Adobe Premiere Pro & After Effects',
-    'NextJs',
-    'Portfolio Management System (C++)',
-    'Figma Design'
+  const practices = [
+    'API design and third-party integrations',
+    'Authentication and role-based access control',
+    'Database modeling and application troubleshooting',
+    'Git, Postman, Swagger and OpenAPI'
   ]
 
   const slideInLeft = {
@@ -69,17 +61,8 @@ const Skills = ({ isDarkMode }) => {
                       <skill.icon className="w-5 h-5 text-blue-500 mr-2" />
                       <span className={`font-medium ${isDarkMode ? 'text-gray-300' : 'text-gray-700'}`}>{skill.name}</span>
                     </div>
-                    <span className={`text-sm ${isDarkMode ? 'text-gray-400' : 'text-gray-500'}`}>{skill.level}%</span>
                   </div>
-                  <div className={`w-full rounded-full h-2 ${isDarkMode ? 'bg-gray-700' : 'bg-gray-200'}`}>
-                    <motion.div
-                      className="h-2 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full"
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${skill.level}%` }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, delay: index * 0.1 }}
-                    />
-                  </div>
+                  <p className={`pl-7 text-sm ${isDarkMode ? 'text-gray-400' : 'text-gray-600'}`}>{skill.stack}</p>
                 </motion.div>
               ))}
             </div>
@@ -92,11 +75,11 @@ const Skills = ({ isDarkMode }) => {
             viewport={{ once: true }}
           >
             <h3 className={`text-2xl font-semibold mb-6 flex items-center ${isDarkMode ? 'text-blue-400' : 'text-blue-600'}`}>
-              <Award className="mr-3" />
-              Certifications
+              <Layers className="mr-3" />
+              How I Work
             </h3>
             <div className="space-y-4">
-              {certifications.map((cert, index) => (
+              {practices.map((practice, index) => (
                 <motion.div
                   key={index}
                   className={`p-4 rounded-lg hover:shadow-lg transition-all duration-300 ${
@@ -111,8 +94,8 @@ const Skills = ({ isDarkMode }) => {
                   whileHover={{ scale: 1.02, x: 10 }}
                 >
                   <div className="flex items-center">
-                    <Award className="w-5 h-5 text-yellow-500 mr-3" />
-                    <span className={`font-medium ${isDarkMode ? 'text-gray-300' : 'text-gray-700'}`}>{cert}</span>
+                    <GitBranch className="w-5 h-5 text-blue-500 mr-3" />
+                    <span className={`font-medium ${isDarkMode ? 'text-gray-300' : 'text-gray-700'}`}>{practice}</span>
                   </div>
                 </motion.div>
               ))}

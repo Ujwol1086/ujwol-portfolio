@@ -308,12 +308,9 @@ const Hero = ({ scrollToSection, isDarkMode }) => {
   };
   
   const roles = [
-    "Frontend Developer",
-    "Backend Developer", 
-    "Full Stack Developer",
-    "React Developer",
-    "Node.js Developer",
-    "UI/UX Enthusiast"
+    "Full-Stack Developer",
+    "Backend Developer",
+    "Software Developer"
   ];
 
   // Typewriter effect logic
@@ -503,13 +500,9 @@ const Hero = ({ scrollToSection, isDarkMode }) => {
               className={`text-lg md:text-xl lg:text-2xl mb-8 max-w-2xl mx-auto lg:mx-0 ${isDarkMode ? 'text-gray-300' : 'text-gray-700'}`}
               variants={heroItemVariant}
             >
-              Innovative IT Professional & Full Stack Developer passionate about
-              creating
-              <span className={`font-semibold ${isDarkMode ? 'text-blue-400' : 'text-blue-600'}`}>
-                {" "}
-                digital solutions
-              </span>{" "}
-              that make a difference.
+              I build web applications with React and Next.js, and the APIs
+              behind them with Node.js, Express, and Python/FastAPI. Based in
+              Kathmandu, Nepal.
             </motion.p>
 
             <motion.div
