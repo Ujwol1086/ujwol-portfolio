@@ -7,7 +7,7 @@ import { Rise, SplitHeading } from './portfolio/Reveal';
 import { SkillStack } from './portfolio/SkillStack';
 import { portfolio } from './portfolio/content';
 import './portfolio/reference.css';
-import profile from './assets/Profile.jpg';
+import profile from './assets/ProfileCircle.png';
 
 const sections = [
   ['01', 'About', '#about'],
@@ -179,7 +179,7 @@ function About() {
           </div>
           <Rise className="ua-about-photo" delay={0.1}>
             <figure>
-              <motion.img src={profile} alt="Ujwol Aryal" loading="lazy" initial={reduce ? false : { scale: 1.16 }} whileInView={{ scale: 1 }} viewport={{ once: true, amount: 0.4 }} transition={{ duration: 1.4, ease: [0.16, 0.84, 0.24, 1] }} />
+              <motion.img src={profile} alt="Ujwol Aryal" loading="lazy" initial={reduce ? false : { scale: 1.06 }} whileInView={{ scale: 1 }} viewport={{ once: true, amount: 0.4 }} transition={{ duration: 1.4, ease: [0.16, 0.84, 0.24, 1] }} />
               <figcaption className="ua-mono">[ {portfolio.name} ]</figcaption>
             </figure>
           </Rise>
