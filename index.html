@@ -3,7 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0f172a" />
+    <meta name="theme-color" content="#101011" />
+    <script>
+      document.documentElement.classList.add('ua-booting');
+      setTimeout(function () { document.documentElement.classList.remove('ua-booting'); }, 8000);
+    </script>
+    <style>
+      html.ua-booting, html.ua-booting body { background: #101011; overflow: hidden; }
+      html.ua-booting body::before { content: ""; position: fixed; inset: 0; background: #101011; z-index: 9998; }
+    </style>
 
     <!-- Primary Meta Tags -->
     <title>Ujwol Aryal - Full Stack Developer</title>
