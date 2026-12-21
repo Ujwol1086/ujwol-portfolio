@@ -70,7 +70,7 @@ export function SkillStack({ skills }) {
           <div className="ua-shell ua-skill-wrap">
             <div className="ua-skill-copy">
               <div>
-                <p className="ua-mono">[ 03 / STACK ]</p>
+                <p className="ua-mono">[ 04 / STACK ]</p>
                 <h2 id="ua-skills-title">Skills &amp; Expertise</h2>
               </div>
               <div className="ua-skill-panel" key={current.name}>
@@ -114,7 +114,7 @@ export function SkillStack({ skills }) {
         </div>
       ) : (
         <div className="ua-shell ua-skill-list">
-          <p className="ua-mono">[ 03 / STACK ]</p>
+          <p className="ua-mono">[ 04 / STACK ]</p>
           <h2 id="ua-skills-title">Skills &amp; Expertise</h2>
           <ul className="ua-skill-acc">
             {skills.map((skill, index) => {
